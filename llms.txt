@@ -1,0 +1,19 @@
+# scheduled-shipment-job-alerts
+
+> A Java shipment job that validates proof of delivery and captures exceptions.
+
+## What this repository proves
+
+User outcome: A focused shipment and proof-of-delivery decision with an observable exception capture path.
+Use case: scheduled-job-alerting
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `errors.capture`
+
+Infrai capabilities used: errors.capture
+Runnable entry points: see README.md
+Verification sources: `src/test/java/logistics/ShipmentJobServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
